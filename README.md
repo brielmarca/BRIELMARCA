@@ -1,8 +1,9 @@
 <h1 align="center">Hi, I'm Gabriel Marca </h1>
-<h3 align="center">Full-Stack Developer | Java & Spring Boot | Production-ready web systems</h3>
+<h3 align="center">Software Developer @ Techniks | Backend & Full-Stack | Java, Spring Boot, React & TypeScript</h3>
 
 <p align="center">
   <a href="https://brielmarca-portfolio.pages.dev"><img src="https://img.shields.io/badge/Portfolio-View%20Live-7C3AED?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="View Gabriel Marca's portfolio" /></a>
+  <a href="https://www.linkedin.com/in/gabrielmarca/"><img src="https://img.shields.io/badge/LinkedIn-gabrielmarca-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:brielmarcacontact@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/brielmarca"><img src="https://img.shields.io/badge/GitHub-brielmarca-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <img src="https://komarev.com/ghpvc/?username=brielmarca&style=for-the-badge&color=6f42c1" alt="Profile views" />
@@ -14,11 +15,15 @@
 
 ## About me
 
-I'm a Full-Stack Developer focused on building complete, secure and production-ready web solutions for real businesses.
+I'm a Software Developer at **Techniks** and a backend & full-stack developer with **5 years of experience** building complete, secure and production-ready web solutions for real businesses. I'm also a Computer Science student at the **University of the People (UoPeople)**.
 
 I work across the full software development lifecycle, from understanding the business and planning the project to frontend, backend, database modeling, deployment and maintenance.
 
 I build websites, MVPs, CRUD applications, management platforms, admin dashboards, authentication systems, payment gateway integrations and custom REST APIs.
+
+**Currently:** building a CRM with a WhatsApp chatbot at Techniks (in development), maintaining the **4Four Fight Academy** production system (Java, Spring Boot, React, TypeScript and PostgreSQL), and mentoring **14 students** at **NextStack Academy**, the developer community I founded.
+
+📍 Pelotas, RS, Brazil · **Open to remote junior/intern backend and full-stack roles** · Advanced English
 
 ## Main technologies
 
@@ -64,18 +69,9 @@ I also manage production infrastructure, including VPS environments, Linux serve
 - Deploying applications with Docker, Linux, Nginx and Cloudflare
 - Developing clean, responsive and professional user interfaces
 
-## GitHub stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=brielmarca&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Gabriel Marca GitHub stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=brielmarca&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
-</p>
-
 ## Contact
 
 - Portfolio: https://brielmarca-portfolio.pages.dev
+- LinkedIn: https://www.linkedin.com/in/gabrielmarca/
 - Email: brielmarcacontact@gmail.com
 - GitHub: https://github.com/brielmarca

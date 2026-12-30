@@ -1,82 +1,38 @@
-<h1 align="center">Hi, I'm Gabriel Marca </h1>
-<h3 align="center">Full-Stack Developer | Java & Spring Boot | Production-ready web solutions</h3>
+# Gabriel Marca
 
-<p align="center">
-  <a href="https://brielmarca-portfolio.pages.dev"><img src="https://img.shields.io/badge/Portfolio-View%20Live-7C3AED?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="View Gabriel Marca's portfolio" /></a>
-  <a href="mailto:brielmarcacontact@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/brielmarca"><img src="https://img.shields.io/badge/GitHub-brielmarca-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <img src="https://komarev.com/ghpvc/?username=brielmarca&style=for-the-badge&color=6f42c1" alt="Profile views" />
-</p>
+**Software Developer @ Techniks | Backend & Full-Stack Developer**
 
-<p align="center">
-  <strong>Live portfolio:</strong> <a href="https://brielmarca-portfolio.pages.dev">brielmarca-portfolio.pages.dev</a>
-</p>
+Java, Spring Boot, React, TypeScript, PostgreSQL, Docker, Linux
 
-## About me
+Pelotas, RS, Brazil - Open to remote junior/intern backend and full-stack roles - Advanced English
 
-I'm a Full-Stack Developer focused on building complete, secure and production-ready web solutions for real businesses.
+[Portfolio](https://brielmarca-portfolio.pages.dev/) | [LinkedIn](https://www.linkedin.com/in/gabrielmarca/) | [Email](mailto:brielmarcacontact@gmail.com)
 
-I work across the full software development lifecycle, from understanding the business and planning the project to frontend, backend, database modeling, deployment and maintenance.
+## About
 
-I build websites, MVPs, CRUD applications, management platforms, admin dashboards, authentication systems, payment gateway integrations and custom REST APIs.
+I am a backend and full-stack developer with 5 years of experience building web systems, and a Computer Science student at the University of the People (UoPeople). I build secure, production-ready applications across backend, frontend, databases, and infrastructure - from business requirements and database modeling to deployment and maintenance.
 
-## Main technologies
+## Featured work
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,react,ts,js,html,css,tailwind,python,cpp,postgres,mysql,mongodb,redis,docker,git,github,linux,nginx,cloudflare,maven,gradle,vscode,idea,postman&perline=9" alt="Technology icons" />
-</p>
+- **4Four Fight Academy** - Production full-stack gym management system (live, paid client project). Java, Spring Boot, React, TypeScript, and PostgreSQL, with authentication, protected areas, admin and student management, and membership features.
+- **Techniks CRM and WhatsApp chatbot** - CRM with a WhatsApp chatbot, currently in development.
+- **Norad Capital** - Institutional website for a finance company, currently in development. React and TypeScript with a responsive, professional frontend.
+- **NextStack Academy** - Developer community I founded; I mentor 14 students learning software development.
 
-## Backend, infrastructure and security
+## Stack
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Java-21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
-  <img src="https://img.shields.io/badge/Spring%20Boot-3.x-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/REST-API-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST API" />
-  <img src="https://img.shields.io/badge/Auth-JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
-  <img src="https://img.shields.io/badge/TLS-1.3-0052CC?style=for-the-badge&logo=letsencrypt&logoColor=white" alt="TLS 1.3" />
-  <img src="https://img.shields.io/badge/SSL-Secure-00A98F?style=for-the-badge&logo=letsencrypt&logoColor=white" alt="SSL" />
-  <img src="https://img.shields.io/badge/Docker-Containers-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Linux-Servers-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Nginx-Reverse%20Proxy-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
-  <img src="https://img.shields.io/badge/Cloudflare-DNS%20%26%20Security-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
-</p>
+- **Backend:** Java, Spring Boot, Spring Security, REST APIs, Node.js, Express
+- **Frontend:** React, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS, Vite
+- **Databases:** PostgreSQL, MySQL, MariaDB, MongoDB, Redis, Supabase, SQLite, Prisma
+- **Infrastructure:** Docker, Docker Compose, Linux, VPS, Nginx, Cloudflare, Cloudflare Pages
+- **Security:** JWT authentication, role-based access control, MFA/TOTP, rate limiting, CORS, HTTPS/TLS
+- **Tools:** Git, GitHub, IntelliJ IDEA, VS Code, Postman
 
-I work with JWT authentication, role-based access control, CORS policies, rate limiting, environment variables and secure handling of credentials, secrets and API keys.
+## Currently
 
-I also manage production infrastructure, including VPS environments, Linux servers, Docker containers, Nginx, Cloudflare, TLS/SSL certificates, DNS configuration, domains and application deployments.
+- Software Developer at **Techniks**
+- Founder and mentor at **NextStack Academy**
+- BSc Computer Science student at **University of the People**
+- Open to **remote junior/intern backend and full-stack opportunities**
 
-## What I build
-
-- Business websites and landing pages
-- MVPs and full-stack web applications
-- CRUD systems and management platforms
-- Admin dashboards and client areas
-- Authentication systems and protected routes
-- Payment gateway integrations
-- Custom REST APIs
-- Production-ready deployments
-
-## Current focus
-
-Currently improving production-grade Java and Spring Boot systems, React interfaces, security, deployment automation and cloud infrastructure.
-
-## How I work
-
-I use Git and GitHub for version control and follow structured development workflows.
-
-I care about clean code, layered architecture, problem-solving, maintainable software design and clear documentation.
-
-Alongside my work as a developer, I also mentor programming students in software development fundamentals, frontend, backend, databases, Linux, development environments and AI-assisted development.
-
-## Languages
-
-- Portuguese: Native
-- English: Fluent / professional working proficiency
-- Spanish: Improving
-- Italian: Improving
-
-## Contact
-
-- Portfolio: [brielmarca-portfolio.pages.dev](https://brielmarca-portfolio.pages.dev)
-- GitHub: [github.com/brielmarca](https://github.com/brielmarca)
-- Email: [brielmarcacontact@gmail.com](mailto:brielmarcacontact@gmail.com)
+Let's connect: [Portfolio](https://brielmarca-portfolio.pages.dev/) | [LinkedIn](https://www.linkedin.com/in/gabrielmarca/) | brielmarcacontact@gmail.com
